@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#020b0e" />
+  <meta name="description" content="Planifica tu caminata a las cataratas de Bongará: un día tipo, lista de equipo y preguntas frecuentes." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <title>Planifica · TREKBON</title>
+  <!-- evita ver la página sin estilos mientras cargan (se muestra al llegar base.css; a los 4 s como respaldo) -->
+  <style>html{background:#020b0e;color-scheme:dark}body{visibility:hidden;animation:tb-reveal 0s 4s forwards}@keyframes tb-reveal{to{visibility:visible}}</style>
+  <noscript><style>body{visibility:visible;animation:none}</style></noscript>
+</head>
+<body data-page="planifica">
+  <main id="main">
+    <header class="page-hero">
+      <div class="page-hero__bg"><img src="/img/portal.webp" alt="" fetchpriority="high" /></div>
+      <div class="wrap">
+        <p class="stage-chip"><b>05</b>Etapa del recorrido</p>
+        <h1>Prepara tu caminata.</h1>
+        <p class="lead">Cómo se vive un día en el sendero, qué llevar en la mochila y lo que más nos preguntan.</p>
+      </div>
+    </header>
+
+    <section class="section day" aria-labelledby="day-title">
+      <div class="trail"><i style="--y:10%"></i></div>
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div><p class="tag" data-reveal>Un día en el sendero</p><h2 id="day-title" data-reveal style="--d:.1s">Mueve el sol y recorre la jornada.</h2></div>
+          <p class="lead muted" data-reveal style="--d:.2s">Horarios orientativos para una caminata de ida y vuelta. Ajusta según tu ritmo, el clima y tu guía.</p>
+        </div>
+        <div class="day-stage" id="day-stage">
+          <div class="day-sky" aria-hidden="true"><span class="day-sun"></span><img src="/img/finale.webp" alt=""></div>
+          <div class="day-info" aria-live="polite">
+            <p class="day-time" id="day-time">06:00</p>
+            <h3 id="day-heading">El bosque despierta.</h3>
+            <p class="muted" id="day-text"></p>
+          </div>
+          <label class="day-range"><span class="sr">Hora del día</span><input type="range" id="day-range" min="5" max="20" step=".25" value="6"></label>
+          <ol class="day-marks" id="day-marks"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--mist pack" aria-labelledby="pack-title">
+      <div class="trail"><i style="--y:12%"></i></div>
+      <div class="wrap pack-grid">
+        <div class="pack-intro">
+          <p class="tag" data-reveal>Tu mochila</p>
+          <h2 id="pack-title" data-reveal style="--d:.1s">Lista de equipo para el bosque de neblina.</h2>
+          <p class="lead muted" data-reveal style="--d:.2s">Marca lo que ya tienes. La lista se guarda en este dispositivo y puedes descargarla.</p>
+          <div class="pack-meter" id="pack-meter">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="pm-bg"/><circle cx="60" cy="60" r="52" class="pm-fg" pathLength="100"/></svg>
+            <p><b id="pack-count">0/0</b><span id="pack-label">artículos listos</span></p>
+          </div>
+          <div class="pack-actions">
+            <button class="btn" type="button" id="pack-download">Descargar lista</button>
+            <button class="btn btn--ghost" type="button" id="pack-reset">Desmarcar todo</button>
+          </div>
+        </div>
+        <div class="pack-groups" id="pack-groups"></div>
+      </div>
+    </section>
+
+    <section class="section faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div>
+          <p class="tag" data-reveal>Antes de salir</p>
+          <h2 id="faq-title" data-reveal style="--d:.1s">Preguntas frecuentes.</h2>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <section class="section app" id="app" aria-labelledby="app-title">
+      <div class="trail"><i style="--y:10%"></i></div>
+      <div class="wrap app-grid">
+        <div class="app-copy">
+          <p class="tag" data-reveal>La app</p>
+          <h2 id="app-title" data-reveal style="--d:.1s">TREKBON en tu bolsillo.</h2>
+          <p class="lead muted" data-reveal style="--d:.2s">En el sendero casi no hay señal. Descarga la app antes de salir y lleva contigo el mapa, las rutas y tu lista de equipo.</p>
+          <ul class="app-features" data-reveal style="--d:.25s">
+            <li><b>Mapa sin conexión</b><span>Las cuatro cataratas y sus senderos, sin datos móviles.</span></li>
+            <li><b>Tu ruta paso a paso</b><span>Distancia recorrida, tiempo y hora sugerida de regreso.</span></li>
+            <li><b>Equipo y código del caminante</b><span>Las mismas listas de este sitio, siempre a mano.</span></li>
+          </ul>
+          <div class="app-stores" id="app-stores" data-reveal style="--d:.3s"></div>
+        </div>
+        <div class="phone-wrap" id="phone-wrap" aria-hidden="true">
+          <div class="phone">
+            <div class="phone__screen">
+              <img src="/img/gocta.webp" alt="" loading="lazy">
+              <div class="phone__top"><span>9:41</span><span class="phone__notch"></span><span>Sin señal · offline</span></div>
+              <div class="phone__badge"><img src="/brand/trekbon-mark-96.webp" alt=""><b>TREKBON</b></div>
+              <div class="phone__card">
+                <small>Ruta activa</small>
+                <strong>Cocachimba → Gocta</strong>
+                <svg viewBox="0 0 200 50"><path class="phone__elev" d="M0 42 C20 40 30 30 50 32 S80 18 100 20 130 8 150 12 180 6 200 4" pathLength="100"/><circle class="phone__dot" r="4" cx="0" cy="42"/></svg>
+                <div class="phone__stats"><span><b id="phone-km">0.0</b> km</span><span><b>5–6 h</b> ida y vuelta</span><span><b>14:00</b> regreso</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="phone-glow"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/src/pages/planifica.js"></script>
+</body>
+</html>

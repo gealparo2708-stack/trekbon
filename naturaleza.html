@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#020b0e" />
+  <meta name="description" content="Fauna y flora registradas cerca de las cataratas de Bongará: gallito de las rocas, mono choro, oso de anteojos, orquídeas y más." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <title>Naturaleza · TREKBON</title>
+  <!-- evita ver la página sin estilos mientras cargan (se muestra al llegar base.css; a los 4 s como respaldo) -->
+  <style>html{background:#020b0e;color-scheme:dark}body{visibility:hidden;animation:tb-reveal 0s 4s forwards}@keyframes tb-reveal{to{visibility:visible}}</style>
+  <noscript><style>body{visibility:visible;animation:none}</style></noscript>
+</head>
+<body data-page="naturaleza">
+  <main id="main">
+    <header class="page-hero">
+      <div class="page-hero__bg"><img src="/img/gocta-bosque.webp" alt="" fetchpriority="high" /></div>
+      <div class="wrap">
+        <p class="stage-chip"><b>04</b>Etapa del recorrido</p>
+        <h1>Quién vive junto al agua.</h1>
+        <p class="lead">Aves, mamíferos y orquídeas registrados en los inventarios de Gocta, Yumbilla y Chinata.</p>
+        <div class="page-hero__meta">
+          <div><strong id="count-fauna">6</strong><span>especies de fauna</span></div>
+          <div><strong id="count-flora">5</strong><span>especies de flora</span></div>
+          <div><strong>Bosque de neblina</strong><span>ecosistema principal</span></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="section species" aria-labelledby="species-title">
+      <div class="trail"><i style="--y:8%"></i></div>
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div><p class="tag" data-reveal>Guía de campo</p><h2 id="species-title" data-reveal style="--d:.1s">Aprende a reconocerlos antes de salir.</h2></div>
+          <div class="filters" role="tablist" aria-label="Filtrar especies" data-reveal style="--d:.2s">
+            <button role="tab" aria-selected="true" data-f="all">Todas</button>
+            <button role="tab" aria-selected="false" data-f="fauna">Fauna</button>
+            <button role="tab" aria-selected="false" data-f="flora">Flora</button>
+          </div>
+        </div>
+        <div class="species-grid" id="species-grid"></div>
+        <p class="species-note muted">Fotografías reales de referencia; no todas fueron tomadas en Bongará. Ver un animal no está garantizado.</p>
+      </div>
+    </section>
+
+    <section class="section section--mist pledge" aria-labelledby="pledge-title">
+      <div class="trail"><i style="--y:14%"></i></div>
+      <div class="wrap pledge-grid">
+        <div>
+          <p class="tag" data-reveal>Código del caminante</p>
+          <h2 id="pledge-title" data-reveal style="--d:.1s">Cinco compromisos para dejar el bosque como lo encontraste.</h2>
+          <p class="lead muted" data-reveal style="--d:.2s">Márcalos para aceptarlos. Tu elección se guarda en este dispositivo.</p>
+        </div>
+        <div class="pledge-card">
+          <ul class="pledge-list" id="pledge-list"></ul>
+          <div class="pledge-badge" id="pledge-badge" aria-live="polite">
+            <img src="/brand/trekbon-mark-96.webp" alt="" width="64" height="64">
+            <p><b id="pledge-status">0 de 5</b><span id="pledge-msg">Marca los compromisos para obtener tu sello.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="sheet species-sheet" id="species-sheet" aria-labelledby="sheet-title"></dialog>
+  <script type="module" src="/src/pages/naturaleza.js"></script>
+</body>
+</html>

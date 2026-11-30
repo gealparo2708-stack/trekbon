@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#020b0e" />
+  <meta name="description" content="TREKBON: rutas a pie hacia las cataratas Gocta, Yumbilla y Chinata en el bosque de neblina de Bongará, Amazonas, Perú." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preload" as="image" href="/seq/descenso/001.webp" />
+  <title>TREKBON · Trekking en Bongará, Amazonas</title>
+  <!-- evita ver la página sin estilos mientras cargan (se muestra al llegar base.css; a los 4 s como respaldo) -->
+  <style>html{background:#020b0e;color-scheme:dark}body{visibility:hidden;animation:tb-reveal 0s 4s forwards}@keyframes tb-reveal{to{visibility:visible}}</style>
+  <noscript><style>body{visibility:visible;animation:none}</style></noscript>
+  <script type="module" crossorigin src="/assets/inicio-Yl1f811J.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/layout-BmT_2e3N.js">
+  <link rel="modulepreload" crossorigin href="/assets/sequence-CWAKzNgm.js">
+  <link rel="stylesheet" crossorigin href="/assets/layout-CPpFIVI0.css">
+  <link rel="stylesheet" crossorigin href="/assets/inicio-BonOA5Hc.css">
+</head>
+<body data-page="inicio">
+  <main id="main">
+    <section class="hero" id="hero">
+      <div class="hero__sticky">
+        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+        <img class="hero__fallback" src="/seq/descenso/001.webp" alt="" hidden />
+        <div class="hero__veil"></div>
+        <div class="wrap hero__copy">
+          <p class="tag hero__tag">Bongará, Amazonas · Perú</p>
+          <h1 class="hero__title"><span class="hero__line">El agua cae.</span><span class="hero__line hero__line--metal">Tú subes.</span></h1>
+          <div class="hero__foot">
+            <p class="lead">Rutas a pie hacia Gocta, Yumbilla y Chinata, en el bosque de neblina del norte del Perú.</p>
+            <div class="hero__ctas">
+              <a class="btn" href="/cataratas.html">Ver las cataratas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn--ghost" href="/mapa.html">Abrir el mapa 3D</a>
+            </div>
+          </div>
+        </div>
+        <div class="hero__depth" aria-hidden="true">
+          <span class="hero__depth-label">Descenso</span>
+          <div class="hero__depth-bar"><i></i></div>
+          <span class="hero__depth-value"><b>0</b> m</span>
+        </div>
+        <div class="hero__lens" aria-hidden="true"></div>
+        <p class="hero__hint" aria-hidden="true">Desliza para descender</p>
+        <p class="hero__arrival" aria-hidden="true">Al pie de la caída, 771 metros después.</p>
+      </div>
+    </section>
+
+    <section class="section journey" aria-labelledby="journey-title">
+      <div class="trail"><i style="--y:14%"></i></div>
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div><p class="tag" data-reveal>Cómo recorrer este sitio</p><h2 id="journey-title" data-reveal style="--d:.1s">Un sendero en cinco etapas.</h2></div>
+          <p class="lead muted" data-reveal style="--d:.2s">Cada página es un tramo del viaje: conoce las cataratas, ubícalas en el mapa, aprende a reconocer su fauna y prepara tu caminata.</p>
+        </div>
+        <ol class="stage-list" id="stage-list"></ol>
+      </div>
+      <figure class="stage-preview" aria-hidden="true"><img alt="" /></figure>
+    </section>
+
+    <section class="section section--mist deck-section" aria-labelledby="deck-title">
+      <div class="trail"><i style="--y:20%"></i></div>
+      <div class="wrap deck-grid">
+        <div class="deck-copy">
+          <p class="tag" data-reveal>Cuatro cataratas, una provincia</p>
+          <h2 id="deck-title" data-reveal style="--d:.1s">A menos de 12 km en línea recta.</h2>
+          <p class="lead muted" data-reveal style="--d:.2s">Valera, Cuispes y San Carlos están conectados por carretera desde Pedro Ruiz. Elige una base y combina dos cataratas en un mismo viaje.</p>
+          <div class="deck-controls" data-reveal style="--d:.3s">
+            <button class="btn" type="button" id="deck-next">Siguiente catarata</button>
+            <p class="deck-name" aria-live="polite"><b id="deck-current">Gocta</b><span id="deck-meta">Valera · 771 m</span></p>
+          </div>
+        </div>
+        <div class="deck" id="deck" role="group" aria-label="Fotografías de las cataratas"></div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

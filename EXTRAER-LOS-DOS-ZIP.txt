@@ -1,0 +1,1 @@
+Extrae Trekking-Bongara-Naturaleza.zip y Trekking-Bongara-Videos-Portal-Cierre.zip en la MISMA carpeta. Ambos tienen la misma carpeta raíz Trekking-Bongara. Después ejecuta npm ci y npm run dev. El segundo ZIP contiene los videos del portal y del cierre, necesarios para que funcionen todas las secciones.

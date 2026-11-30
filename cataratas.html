@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#020b0e" />
+  <meta name="description" content="Gocta, Yumbilla, Chinata y Pabellón: altura, punto de partida y dificultad de las cataratas de Bongará." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <title>Cataratas · TREKBON</title>
+  <!-- evita ver la página sin estilos mientras cargan (se muestra al llegar base.css; a los 4 s como respaldo) -->
+  <style>html{background:#020b0e;color-scheme:dark}body{visibility:hidden;animation:tb-reveal 0s 4s forwards}@keyframes tb-reveal{to{visibility:visible}}</style>
+  <noscript><style>body{visibility:visible;animation:none}</style></noscript>
+</head>
+<body data-page="cataratas">
+  <main id="main">
+    <header class="page-hero flight" id="flight">
+      <div class="page-hero__bg flight__bg">
+        <picture><source srcset="/seq/vuelo-hd/001.avif" type="image/avif"><img src="/seq/vuelo/001.webp" alt="" fetchpriority="high" /></picture>
+        <canvas class="flight__canvas" aria-hidden="true"></canvas>
+      </div>
+      <div class="flight__hud" aria-hidden="true">
+        <span class="flight__hint"><i></i><em class="flight__hint-mouse">Mueve el cursor para sobrevolar</em><em class="flight__hint-touch">Sobrevuelo del valle</em></span>
+        <span class="flight__bar"><b></b></span>
+      </div>
+      <div class="wrap">
+        <p class="stage-chip"><b>02</b>Etapa del recorrido</p>
+        <h1>Siete caídas, siete caminos.</h1>
+        <p class="lead">Cada catarata parte de un pueblo distinto. Aquí tienes lo esencial para elegir la tuya.</p>
+        <div class="page-hero__meta">
+          <div><strong data-count="1800">895 m</strong><span>Yumbilla, la más alta</span></div>
+          <div><strong data-count="1800">771 m</strong><span>Gocta, dos saltos</span></div>
+          <div><strong id="falls-count" data-count="1100">7</strong><span>cataratas en la ruta</span></div>
+        </div>
+      </div>
+    </header>
+
+    <section class="s3" id="falls" aria-labelledby="s3-title">
+      <div class="s3-anchors" aria-hidden="true"></div>
+      <div class="s3-pin">
+        <div class="s3-head">
+          <p class="tag">Siete cataratas, una espiral</p>
+          <h2 id="s3-title">Gira la espiral y baja con el agua.</h2>
+          <p class="s3-hint"><i aria-hidden="true"></i>Haz scroll para girar la espiral</p>
+        </div>
+        <div class="s3-scene">
+          <div class="s3-fall" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+        </div>
+        <div class="s3-pool" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
+        <aside class="s3-panel" aria-live="polite"></aside>
+        <nav class="s3-nav" aria-label="Cambiar de catarata">
+          <button type="button" class="s3-prev" aria-label="Catarata anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+          <div class="s3-nav__mid"><div class="s3-nav__row"><b class="s3-nav__label">01. Gocta</b><span class="s3-nav__count">1 / 4</span></div><div class="s3-nav__bar"><i></i></div></div>
+          <button type="button" class="s3-next" aria-label="Catarata siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section section--mist heights" aria-labelledby="heights-title">
+      <div class="trail"><i style="--y:18%"></i></div>
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div><p class="tag" data-reveal>Para dimensionar</p><h2 id="heights-title" data-reveal style="--d:.1s">Más del doble que la Torre Eiffel.</h2></div>
+          <p class="lead muted" data-reveal style="--d:.2s">Pasa el cursor o toca cada columna para ver su altura. La escala es la misma para todas.</p>
+        </div>
+        <div class="heights-chart" id="heights" data-reveal></div>
+        <p class="heights-note">Alturas totales publicadas por fuentes oficiales y de referencia. La Torre Eiffel mide 330 m con su antena.</p>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery-section" aria-labelledby="gallery-title">
+      <div class="gallery-pin">
+        <div class="wrap gallery-head">
+          <div class="section-head"><p class="tag">Gocta desde cuatro ángulos</p><h2 id="gallery-title">Baja y el rollo avanza.</h2></div>
+          <p class="gallery-count" aria-hidden="true"><b id="gallery-n">01</b> / 04</p>
+        </div>
+        <div class="gallery-track" id="gallery" tabindex="0" aria-label="Galería de Gocta"></div>
+        <div class="wrap gallery-foot"><p class="gallery-caption" id="gallery-caption" aria-live="polite"></p><div class="gallery-progress" aria-hidden="true"><i id="gallery-bar"></i></div></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/src/pages/cataratas.js"></script>
+</body>
+</html>

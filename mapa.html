@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#020b0e" />
+  <meta name="description" content="Mapa 3D interactivo de la provincia de Bongará con la ubicación de sus cataratas." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <title>Mapa 3D · TREKBON</title>
+  <!-- evita ver la página sin estilos mientras cargan (se muestra al llegar base.css; a los 4 s como respaldo) -->
+  <style>html{background:#020b0e;color-scheme:dark}body{visibility:hidden;animation:tb-reveal 0s 4s forwards}@keyframes tb-reveal{to{visibility:visible}}</style>
+  <noscript><style>body{visibility:visible;animation:none}</style></noscript>
+</head>
+<body data-page="mapa">
+  <main id="main">
+    <section class="map-stage" aria-labelledby="map-title">
+      <canvas class="map-canvas" aria-label="Mapa 3D de Bongará. Usa los botones de la lista para seleccionar cada catarata."></canvas>
+      <div class="map-labels" aria-hidden="true"></div>
+      <div class="map-ui wrap">
+        <div class="map-intro">
+          <p class="stage-chip"><b>03</b>Etapa del recorrido</p>
+          <h1 id="map-title">Bongará en relieve.</h1>
+          <p class="lead">Arrastra para girar, usa + y − para acercar y toca un marcador para ver la catarata.</p>
+        </div>
+        <aside class="map-panel" aria-live="polite">
+          <div class="map-list" role="list" id="map-list"></div>
+          <article class="map-card" id="map-card" hidden></article>
+          <button class="map-reset" type="button" id="map-reset">Ver toda la provincia</button>
+        </aside>
+      </div>
+      <div class="map-zoom" role="group" aria-label="Acercar o alejar el mapa">
+        <button type="button" id="zoom-in" aria-label="Acercar">+</button>
+        <button type="button" id="zoom-out" aria-label="Alejar">−</button>
+      </div>
+      <p class="map-hint" id="map-hint" role="status"><span class="map-hint-mouse">Usa Ctrl + rueda para acercar el mapa</span><span class="map-hint-touch">Usa dos dedos para girar y acercar</span></p>
+      <p class="map-credit">Contorno: Osinergmin, límite provincial 0103. Relieve y curvas de nivel ilustrativos.</p>
+    </section>
+
+    <section class="section route" aria-labelledby="route-title">
+      <div class="trail"><i style="--y:10%"></i></div>
+      <div class="wrap">
+        <div class="section-head section-head--split">
+          <div><p class="tag" data-reveal>Cómo llegar</p><h2 id="route-title" data-reveal style="--d:.1s">De la ciudad al sendero.</h2></div>
+          <p class="lead muted" data-reveal style="--d:.2s">El acceso habitual combina avión o bus, carretera y una caminata con guía local. Confirma horarios y estado de las vías antes de salir.</p>
+        </div>
+        <ol class="route-steps">
+          <li data-reveal><span>1</span><h3>Llega a Amazonas</h3><p class="muted">Vuelos a Jaén o Chachapoyas, o bus interprovincial desde Chiclayo.</p></li>
+          <li data-reveal style="--d:.08s"><span>2</span><h3>Pedro Ruiz</h3><p class="muted">Cruce de carreteras que funciona como puerta de entrada a la provincia.</p></li>
+          <li data-reveal style="--d:.16s"><span>3</span><h3>Tu pueblo base</h3><p class="muted">Cocachimba o San Pablo para Gocta, Cuispes para Yumbilla y Pabellón, San Carlos para Chinata.</p></li>
+          <li data-reveal style="--d:.24s"><span>4</span><h3>A pie</h3><p class="muted">Registra tu ingreso, contrata guía local y sal temprano para volver con luz.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--mist distances" aria-labelledby="dist-title">
+      <div class="trail"><i style="--y:16%"></i></div>
+      <div class="wrap dist-grid">
+        <div>
+          <p class="tag" data-reveal>Distancias en línea recta</p>
+          <h2 id="dist-title" data-reveal style="--d:.1s">¿Cuánto separa una catarata de otra?</h2>
+          <p class="lead muted" data-reveal style="--d:.2s">Elige un punto de partida. Calculamos la distancia a vuelo de pájaro con las coordenadas del mapa; por carretera y sendero será mayor.</p>
+          <div class="dist-picker" role="radiogroup" aria-label="Punto de partida" id="dist-picker"></div>
+        </div>
+        <div class="dist-board" id="dist-board" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="/src/pages/mapa.js"></script>
+</body>
+</html>
